@@ -31,3 +31,8 @@ Two of three low-angle lying-pose outfits passed the true-transparent conversion
 ## QA rule summary
 
 Verify the candidate file itself before calling it a success: real alpha channel with genuinely transparent areas, character identity, outfit matching the source, same pose, anatomically continuous legs, clean edges, and 1152x2048 final size reached by proportional rebuild only.
+
+
+## Correction (2027-01-02, owner review)
+
+The red and beige results recorded above are withdrawn: both bodies were truncated by the bottom edge of the square generation frame, and centring the square on a tall transparent canvas exposed the horizontal cut. QA had checked alpha, identity, outfit and leg continuity but not full-body completeness inside the frame. Both items are reopened for retry from zoomed-out full-body references. QA rule added: the whole body (head to feet, including torso, hips and arms) must lie entirely inside the frame with margin; any body part cut by a frame edge fails QA outright, however good the alpha, identity or outfit.
