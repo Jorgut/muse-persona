@@ -26,3 +26,17 @@ Every character must complete A close-up 68 / B ID passport / C portrait / D fou
 ![C portrait](examples/core5-latest/C-portrait-labeled-contact.jpg)
 ![D four-view](examples/core5-latest/D-four-view-contact.jpg)
 ![Height alignment 841](examples/core5-latest/height-841.webp)
+
+---
+
+<p align="center">
+  <a href="https://github.com/Jorgut/arxintera/tree/main/brand">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jorgut/arxintera/main/brand/assets/arxintera-on-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jorgut/arxintera/main/brand/assets/arxintera-on-light.svg">
+      <img src="https://raw.githubusercontent.com/Jorgut/arxintera/main/brand/assets/arxintera-on-light.svg" width="94" height="94" alt="ARXINTERA" align="middle">
+    </picture>
+  </a>
+  <br>
+  <sub>EIDOMA · An <a href="https://github.com/Jorgut/arxintera">ARXINTERA</a> project</sub>
+</p>
