@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>EIDOMA · Explore</title>
+  <link rel="icon" href="assets/eidoma-mark.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <header>
+    <button class="brand" id="home" aria-label="EIDOMA · Return to start" title="Return to start">
+      <img src="assets/eidoma-mark.svg" alt=""><span>EIDOMA</span>
+    </button>
+    <nav aria-label="View">
+      <button id="explore" aria-pressed="true">Explore</button>
+      <button id="mode" aria-pressed="false">Gallery</button>
+    </nav>
+    <div class="actions">
+      <button id="find" aria-label="Search" title="Search (/)" aria-expanded="false" aria-controls="panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.3"/><path d="m15.4 15.4 5.8 5.8"/></svg>
+      </button>
+      <button id="filter" aria-label="Filters" title="Filters" aria-expanded="false" aria-controls="panel">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h4m5 0h11M2 17h11m5 0h4"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>
+      </button>
+    </div>
+    <section id="panel" aria-label="Search and filter" hidden>
+      <div class="row"><label for="search">Search</label><button id="close" aria-label="Close search">×</button></div>
+      <input id="search" type="search" placeholder="Character, outfit, pose…" autocomplete="off">
+      <div id="options">
+        <label>Character<select id="character"><option value="">All characters</option></select></label>
+        <label>Category<select id="category"><option value="">All categories</option></select></label>
+        <label>Type<select id="type"><option value="">All types</option></select></label>
+      </div>
+      <div class="row"><button id="clear">Clear all</button><button id="show">Show results</button></div>
+    </section>
+  </header>
+  <section id="viewport" tabindex="0" aria-label="Explore. Drag or use arrow keys to pan. Plus and minus zoom. Zero resets.">
+    <div id="world"><div id="nodes"></div></div>
+    <div class="vignette"></div>
+  </section>
+  <section id="list" aria-label="Gallery" hidden></section>
+  <section id="focus" aria-label="Related references" hidden>
+    <svg id="links" aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <defs>
+        <mask id="gaps">
+          <rect width="1440" height="900" fill="white"/>
+          <path fill="black" stroke="none" d="M540 0h360v900H540zM130 495h260v90H130zM1050 495h260v90h-260z"/>
+        </mask>
+      </defs>
+      <g mask="url(#gaps)"><ellipse cx="720" cy="435" rx="461" ry="308"/><ellipse cx="720" cy="435" rx="478" ry="323" stroke-dasharray="1 7"/></g>
+      <g id="rays"></g>
+    </svg>
+    <div id="ring"></div>
+  </section>
+  <div id="empty" hidden><p>No matching references</p><button id="clear-empty">Clear all filters</button></div>
+  <footer id="navigation">
+    <div class="hint">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M9 5l3-3 3 3M9 19l3 3 3-3M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg>
+      Drag to pan<i></i>Pinch to zoom
+    </div>
+    <button id="summary" hidden title="Clear all filters"></button>
+    <div class="controls">
+      <button id="minus" aria-label="Zoom out">−</button>
+      <button id="reset" aria-label="Reset view" title="Reset view (0)"><output id="zoom">100%</output></button>
+      <button id="plus" aria-label="Zoom in">+</button>
+      <button id="locator" aria-label="Map and fit" aria-controls="mini" aria-expanded="false" title="Map and fit">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6M3 15v6h6M21 9V3h-6M21 15v6h-6"/><circle cx="12" cy="12" r="2.5"/></svg>
+      </button>
+    </div>
+    <div id="mini" hidden>
+      <canvas id="map" width="252" height="150" aria-label="Click to locate on canvas"></canvas>
+      <div class="row"><span id="level"></span><button id="fit">Fit all</button></div>
+    </div>
+  </footer>
+  <footer id="breadcrumbs" hidden>
+    <button id="exit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg><span>Back to canvas</span><kbd>ESC</kbd></button>
+    <button id="back" aria-label="Previous reference" title="Previous reference">↶</button>
+    <div id="history" aria-label="Focus history"></div>
+    <span id="total"></span>
+  </footer>
+  <span id="live" role="status" class="sr"></span>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

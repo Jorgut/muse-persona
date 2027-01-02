@@ -1,0 +1,544 @@
+{
+  "schema": 1,
+  "sampleOnly": true,
+  "nodes": [
+    {
+      "id": "masha",
+      "name": "Masha",
+      "type": "character",
+      "character": "masha",
+      "category": "Character canon",
+      "height": 170,
+      "age": 26,
+      "shoe": "38\u201339",
+      "asset": "assets/masha-front.webp",
+      "source": "examples/masha-four-view-v6.webp",
+      "status": "Front-view display crop \u2022 original retained",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "katrina",
+      "name": "Katrina",
+      "type": "character",
+      "character": "katrina",
+      "category": "Character canon",
+      "height": 173,
+      "age": 28,
+      "shoe": "38\u201339",
+      "asset": "assets/katrina-front.webp",
+      "source": "examples/katrina-four-view-v6.webp",
+      "status": "Front-view display crop \u2022 original retained",
+      "x": 440,
+      "y": 0
+    },
+    {
+      "id": "vadim",
+      "name": "Vadim",
+      "type": "character",
+      "character": "vadim",
+      "category": "Character canon",
+      "height": 175,
+      "age": 34,
+      "shoe": "40",
+      "asset": "assets/vadim-front.webp",
+      "source": "examples/vadim-four-view-shorts-v7.webp",
+      "status": "Front-view display crop \u2022 original retained",
+      "x": 880,
+      "y": 0
+    },
+    {
+      "id": "dasha",
+      "name": "Dasha",
+      "type": "character",
+      "character": "dasha",
+      "category": "Character canon",
+      "height": 178,
+      "age": 27,
+      "shoe": "39\u201340",
+      "asset": "assets/dasha-front.webp",
+      "source": "examples/dasha-four-view-v6.webp",
+      "status": "Front-view display crop \u2022 original retained",
+      "x": 1320,
+      "y": 0
+    },
+    {
+      "id": "liam",
+      "name": "Liam",
+      "type": "character",
+      "character": "liam",
+      "category": "Character canon",
+      "height": 178,
+      "age": 32,
+      "shoe": "42",
+      "asset": "assets/liam-front.webp",
+      "source": "examples/liam-four-view-shorts-v9.webp",
+      "status": "Front-view display crop \u2022 original retained",
+      "x": 1760,
+      "y": 0
+    },
+    {
+      "id": "masha-portrait",
+      "name": "Masha \u00b7 portrait C",
+      "type": "portrait",
+      "character": "masha",
+      "category": "Core portrait",
+      "asset": "assets/masha-portrait.webp",
+      "source": "examples/core5-latest/C-portrait-labeled-contact.jpg",
+      "status": "Contact-sheet display crop, not standalone master",
+      "x": 145,
+      "y": -570
+    },
+    {
+      "id": "katrina-portrait",
+      "name": "Katrina \u00b7 portrait C",
+      "type": "portrait",
+      "character": "katrina",
+      "category": "Core portrait",
+      "asset": "assets/katrina-portrait.webp",
+      "source": "examples/core5-latest/C-portrait-labeled-contact.jpg",
+      "status": "Contact-sheet display crop, not standalone master",
+      "x": 585,
+      "y": -570
+    },
+    {
+      "id": "dasha-portrait",
+      "name": "Dasha \u00b7 portrait C",
+      "type": "portrait",
+      "character": "dasha",
+      "category": "Core portrait",
+      "asset": "assets/dasha-portrait.webp",
+      "source": "examples/core5-latest/C-portrait-labeled-contact.jpg",
+      "status": "Contact-sheet display crop, not standalone master",
+      "x": 1465,
+      "y": -570
+    },
+    {
+      "id": "vadim-portrait",
+      "name": "Vadim \u00b7 portrait C",
+      "type": "portrait",
+      "character": "vadim",
+      "category": "Core portrait",
+      "asset": "assets/vadim-portrait.webp",
+      "source": "examples/core5-latest/C-portrait-labeled-contact.jpg",
+      "status": "Contact-sheet display crop, not standalone master",
+      "x": 1025,
+      "y": -570
+    },
+    {
+      "id": "liam-portrait",
+      "name": "Liam \u00b7 portrait C",
+      "type": "portrait",
+      "character": "liam",
+      "category": "Core portrait",
+      "asset": "assets/liam-portrait.webp",
+      "source": "examples/core5-latest/C-portrait-labeled-contact.jpg",
+      "status": "Contact-sheet display crop, not standalone master",
+      "x": 1905,
+      "y": -570
+    },
+    {
+      "id": "wufu-jiaoling",
+      "name": "Cross-collar",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Traditional",
+      "asset": "assets/wufu-jiaoling.webp",
+      "source": "examples/outfits/wufu-jiaoling.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": -125,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "uniform",
+      "name": "Uniform",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Uniform",
+      "asset": "assets/uniform.webp",
+      "source": "examples/outfits/uniform.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 0,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk"
+      ]
+    },
+    {
+      "id": "suit-professional",
+      "name": "Tailored black",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Professional",
+      "asset": "assets/suit-professional.webp",
+      "source": "examples/outfits/suit-professional.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 125,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "sit",
+        "coffee"
+      ]
+    },
+    {
+      "id": "sleepwear",
+      "name": "Blue loungewear",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Casual",
+      "asset": "assets/sleepwear.webp",
+      "source": "examples/outfits/sleepwear.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": -125,
+      "y": 315,
+      "poses": [
+        "stand",
+        "walk",
+        "sit",
+        "coffee"
+      ]
+    },
+    {
+      "id": "qipao",
+      "name": "Ivory qipao",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Traditional",
+      "asset": "assets/qipao.webp",
+      "source": "examples/outfits/qipao.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 0,
+      "y": 315,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "festival",
+      "name": "Festive set",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Festive",
+      "asset": "assets/festival.webp",
+      "source": "examples/outfits/festival.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 125,
+      "y": 315,
+      "poses": [
+        "stand",
+        "walk"
+      ]
+    },
+    {
+      "id": "evening-gown",
+      "name": "Evening gown",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Formal",
+      "asset": "assets/evening-gown.webp",
+      "source": "examples/outfits/evening-gown.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": -125,
+      "y": 505,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "ethnic-robe",
+      "name": "Traditional robe",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Traditional",
+      "asset": "assets/ethnic-robe.webp",
+      "source": "examples/outfits/ethnic-robe.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 0,
+      "y": 505,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "dress",
+      "name": "Violet dress",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Formal",
+      "asset": "assets/dress.webp",
+      "source": "examples/outfits/dress.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 125,
+      "y": 505,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "daily-casual",
+      "name": "Everyday set",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Casual",
+      "asset": "assets/daily-casual.webp",
+      "source": "examples/outfits/daily-casual.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": -125,
+      "y": 695,
+      "poses": [
+        "stand",
+        "walk",
+        "sit",
+        "coffee"
+      ]
+    },
+    {
+      "id": "chinese-set",
+      "name": "Red heritage set",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Traditional",
+      "asset": "assets/chinese-set.webp",
+      "source": "examples/outfits/chinese-set.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 0,
+      "y": 695,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "mecha",
+      "name": "Armor concept",
+      "type": "outfit",
+      "character": "masha",
+      "category": "Fantasy",
+      "asset": "assets/mecha.webp",
+      "source": "examples/outfits/mecha.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 125,
+      "y": 695,
+      "poses": [
+        "stand",
+        "walk"
+      ]
+    },
+    {
+      "id": "menswear-1",
+      "name": "Dark robe",
+      "type": "outfit",
+      "character": "vadim",
+      "category": "Traditional",
+      "asset": "assets/menswear-1.webp",
+      "source": "examples/outfits/menswear-1.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 817.5,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "menswear-2",
+      "name": "Blue robe",
+      "type": "outfit",
+      "character": "vadim",
+      "category": "Traditional",
+      "asset": "assets/menswear-2.webp",
+      "source": "examples/outfits/menswear-2.webp",
+      "status": "Repository sample \u2022 informal association",
+      "x": 942.5,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "dasha-demo",
+      "name": "Structured evening look",
+      "type": "outfit",
+      "character": "dasha",
+      "category": "Formal",
+      "asset": null,
+      "source": null,
+      "status": "Concept placeholder \u2022 not a wardrobe entry",
+      "x": 1320,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "turn"
+      ]
+    },
+    {
+      "id": "katrina-demo",
+      "name": "Weekend layers",
+      "type": "outfit",
+      "character": "katrina",
+      "category": "Casual",
+      "asset": null,
+      "source": null,
+      "status": "Concept placeholder \u2022 not a wardrobe entry",
+      "x": 440,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "sit",
+        "coffee"
+      ]
+    },
+    {
+      "id": "liam-demo",
+      "name": "Tailored daywear",
+      "type": "outfit",
+      "character": "liam",
+      "category": "Professional",
+      "asset": null,
+      "source": null,
+      "status": "Concept placeholder \u2022 not a wardrobe entry",
+      "x": 1760,
+      "y": 125,
+      "poses": [
+        "stand",
+        "walk",
+        "sit",
+        "coffee"
+      ]
+    },
+    {
+      "id": "pose-stand",
+      "name": "Stand",
+      "type": "pose",
+      "character": null,
+      "cluster": "masha",
+      "category": "Standing",
+      "pose": "stand",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": -160,
+      "y": -570
+    },
+    {
+      "id": "pose-walk",
+      "name": "Walk",
+      "type": "pose",
+      "character": null,
+      "cluster": "katrina",
+      "category": "Walking",
+      "pose": "walk",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": 280,
+      "y": -570
+    },
+    {
+      "id": "pose-sit",
+      "name": "Sit",
+      "type": "pose",
+      "character": null,
+      "cluster": "vadim",
+      "category": "Seated",
+      "pose": "sit",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": 720,
+      "y": -570
+    },
+    {
+      "id": "pose-turn",
+      "name": "Turn",
+      "type": "pose",
+      "character": null,
+      "cluster": "dasha",
+      "category": "Turn",
+      "pose": "turn",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": 1160,
+      "y": -570
+    },
+    {
+      "id": "pose-wave",
+      "name": "Wave",
+      "type": "pose",
+      "character": null,
+      "cluster": "liam",
+      "category": "Gesture",
+      "pose": "wave",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": 1600,
+      "y": -570
+    },
+    {
+      "id": "pose-coffee",
+      "name": "Hold a cup",
+      "type": "pose",
+      "character": null,
+      "cluster": "masha",
+      "category": "Prop",
+      "pose": "coffee",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": -20,
+      "y": -570
+    },
+    {
+      "id": "pose-read",
+      "name": "Read",
+      "type": "pose",
+      "character": null,
+      "cluster": "katrina",
+      "category": "Prop",
+      "pose": "read",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": 420,
+      "y": -570
+    },
+    {
+      "id": "pose-rest",
+      "name": "Rest",
+      "type": "pose",
+      "character": null,
+      "cluster": "vadim",
+      "category": "Resting",
+      "pose": "rest",
+      "asset": null,
+      "source": null,
+      "status": "Pose concept placeholder \u2022 no approved image",
+      "x": 860,
+      "y": -570
+    }
+  ]
+}

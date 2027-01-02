@@ -1,0 +1,427 @@
+{
+ "generated": "2026-12-30",
+ "authorization": "Misha 2026-12-30 22:41 all handed over",
+ "files": [
+  {
+   "path": "core5/A/masha-A-closeup68.webp",
+   "source": "workspace/portrait-library/core5/white-closeup68-2x3/masha-white-closeup68-2x3-1000x1500-white.webp",
+   "status": "final",
+   "bytes": 249652,
+   "sha256": "c1c62e493177bb28320b5385a94950b7bd02d986af0566a2a2cb13377178583f"
+  },
+  {
+   "path": "core5/B/masha-B-id.webp",
+   "source": "workspace/portrait-library/core5/id-passport-12-60/masha-id-passport-1050x1470-white.webp",
+   "status": "final",
+   "bytes": 294454,
+   "sha256": "1405769342302a23305bbc187f2ab20ccbd538e8f956844cf47cb1f35b0dc808"
+  },
+  {
+   "path": "core5/C/masha-C-white.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/masha-portrait-no-adornment-1408x1760-white.webp",
+   "status": "final",
+   "bytes": 434848,
+   "sha256": "8b451d62835d2cffe2f7f1476611af9789d5538451f77847bbf9780831b69d28"
+  },
+  {
+   "path": "core5/C/masha-C-transparent.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/masha-portrait-no-adornment-1408x1760-transparent.webp",
+   "status": "final-Dasha-true-transparent-derived-others-white-derived",
+   "bytes": 450832,
+   "sha256": "61b3d6593b1386089a9e991f982f65bdf3ab7132cb128dab1cd6c424e25b327b"
+  },
+  {
+   "path": "core5/A/katrina-A-closeup68.webp",
+   "source": "workspace/portrait-library/core5/white-closeup68-2x3/katrina-white-closeup68-2x3-1000x1500-white.webp",
+   "status": "final",
+   "bytes": 277290,
+   "sha256": "912afa9bdf47a7a9479d0cac13f9d24b96c74d6fd1348bd0c6049b6a344b277b"
+  },
+  {
+   "path": "core5/B/katrina-B-id.webp",
+   "source": "workspace/portrait-library/core5/id-passport-12-60/katrina-id-passport-1050x1470-white.webp",
+   "status": "final",
+   "bytes": 265588,
+   "sha256": "abcb818ce63114382235739199417a3f2093ded4f900dfdbf3b447db51a67be3"
+  },
+  {
+   "path": "core5/C/katrina-C-white.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/katrina-portrait-no-adornment-1408x1760-white.webp",
+   "status": "final",
+   "bytes": 307262,
+   "sha256": "25c8577c58c187d4f20c7900a06e9d4736dd356c69d0df9460f855af319f74ca"
+  },
+  {
+   "path": "core5/C/katrina-C-transparent.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/katrina-portrait-no-adornment-1408x1760-transparent.webp",
+   "status": "final-Dasha-true-transparent-derived-others-white-derived",
+   "bytes": 329790,
+   "sha256": "578ee51dc47fb15fd103d62d77e387e41c00132a3f73c63703ab92f1eb952ca0"
+  },
+  {
+   "path": "core5/A/dasha-A-closeup68.webp",
+   "source": "workspace/portrait-library/core5/white-closeup68-2x3/dasha-white-closeup68-2x3-1000x1500-white.webp",
+   "status": "final",
+   "bytes": 159018,
+   "sha256": "7a91d8ed4e3b9e5b1bfa1f59b70515854b2a21383c3c14592dec6ca10eb40857"
+  },
+  {
+   "path": "core5/B/dasha-B-id.webp",
+   "source": "workspace/portrait-library/core5/id-passport-12-60/dasha-id-passport-1050x1470-white.webp",
+   "status": "final",
+   "bytes": 150316,
+   "sha256": "f8bdf33f681025664c2d6fc2fce5b5dc225bed95e91eb2294c609587d9a9c9a5"
+  },
+  {
+   "path": "core5/C/dasha-C-white.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/dasha-portrait-no-adornment-1408x1760-white.webp",
+   "status": "final",
+   "bytes": 172000,
+   "sha256": "90a17d84602259f9f96c4d8fe8ca17c442716de76699b65410333c1e8390aa79"
+  },
+  {
+   "path": "core5/C/dasha-C-transparent.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/dasha-portrait-no-adornment-1408x1760-transparent.webp",
+   "status": "final-derived-from-true-transparent",
+   "bytes": 906318,
+   "sha256": "7ac5802f54ff4aa07744ba6d4ef31bee6606bdc05e3a89f335b7eef674bd87d4"
+  },
+  {
+   "path": "core5/A/vadim-A-closeup68.webp",
+   "source": "workspace/portrait-library/core5/white-closeup68-2x3/vadim-white-closeup68-2x3-1000x1500-white.webp",
+   "status": "final",
+   "bytes": 238754,
+   "sha256": "f5adbc6a905d13cf900bb38439197eb385de27e97551243e55bb96d045ce2402"
+  },
+  {
+   "path": "core5/B/vadim-B-id.webp",
+   "source": "workspace/portrait-library/core5/id-passport-12-60/vadim-id-passport-1050x1470-white.webp",
+   "status": "final",
+   "bytes": 201406,
+   "sha256": "90909ac1e5ecdaf7faa756ffdd3fd27f3bd2588e771613972fc05c7a4676b0b2"
+  },
+  {
+   "path": "core5/C/vadim-C-white.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/vadim-portrait-no-adornment-1408x1760-white.webp",
+   "status": "final",
+   "bytes": 255876,
+   "sha256": "1be3171049d420818ebe3b3fc1efd71e1d57dff7a8b46c5f5bc6e938a6176ec2"
+  },
+  {
+   "path": "core5/C/vadim-C-transparent.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/vadim-portrait-no-adornment-1408x1760-transparent.webp",
+   "status": "final-Dasha-true-transparent-derived-others-white-derived",
+   "bytes": 277014,
+   "sha256": "3c24abc8174ee3601ad9c98f138eaf3f927974a5c98efd30a7feff8783875293"
+  },
+  {
+   "path": "core5/A/liam-A-closeup68.webp",
+   "source": "workspace/portrait-library/core5/white-closeup68-2x3/liam-white-closeup68-2x3-1000x1500-white.webp",
+   "status": "final",
+   "bytes": 130726,
+   "sha256": "ec715d379834e141a4f5ac507c338fe30c29971447dba75cbe8e6ac8429c81d1"
+  },
+  {
+   "path": "core5/B/liam-B-id.webp",
+   "source": "workspace/portrait-library/core5/id-passport-12-60/liam-id-passport-1050x1470-white.webp",
+   "status": "final",
+   "bytes": 107064,
+   "sha256": "9dffbd7883d7b0d7b013109413849931aa462dec0399af3147017c020c339bf8"
+  },
+  {
+   "path": "core5/C/liam-C-white.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/liam-portrait-no-adornment-1408x1760-white.webp",
+   "status": "final",
+   "bytes": 125170,
+   "sha256": "e7371ed749c60e1abb53ba301f78e4679dc5a057208048728a00076ab4c17f28"
+  },
+  {
+   "path": "core5/C/liam-C-transparent.webp",
+   "source": "workspace/portrait-library/core5/no-adornment-1408x1760/liam-portrait-no-adornment-1408x1760-transparent.webp",
+   "status": "final-Dasha-true-transparent-derived-others-white-derived",
+   "bytes": 142428,
+   "sha256": "6a2e04b644c5d43454b9b8633cd912d2892cceb3ed004fefaf1e1f4b7f0a30b1"
+  },
+  {
+   "path": "core5/D/masha-D-fourview.webp",
+   "source": "workspace/masha-dasha-final/masha-four-view-v6.webp",
+   "status": "final",
+   "bytes": 137584,
+   "sha256": "e86c72627ec614457023e0c2bc479e3a69f32aeb0ba8ce91ba9c7449cb7340df"
+  },
+  {
+   "path": "core5/D/katrina-D-fourview.webp",
+   "source": "workspace/masha-dasha-final/katrina-four-view-v6.webp",
+   "status": "final",
+   "bytes": 134712,
+   "sha256": "4460eb3f45b0411f7c459245905f3ddb3310b38949cecdbe9132ad8191f6516c"
+  },
+  {
+   "path": "core5/D/dasha-D-fourview.webp",
+   "source": "workspace/masha-dasha-final/dasha-four-view-v6.webp",
+   "status": "final",
+   "bytes": 137068,
+   "sha256": "74d372a9ff912a0ecba949faf41d6bc2456c193cfaf2827a7800a1de56ed1818"
+  },
+  {
+   "path": "core5/D/vadim-D-fourview.webp",
+   "source": "workspace/masha-dasha-final/vadim-four-view-shorts-v7.webp",
+   "status": "final",
+   "bytes": 129360,
+   "sha256": "09d09be0d67aad6444af3f071a4f71a0214fba145d2276694a35500150a973d6"
+  },
+  {
+   "path": "core5/D/liam-D-fourview.webp",
+   "source": "workspace/masha-dasha-final/liam-four-view-shorts-v9.webp",
+   "status": "final",
+   "bytes": 112754,
+   "sha256": "07a2aa9124a1d4598901004e5eaeaa0d03c03aef25615704a846d29cc18ea9ce"
+  },
+  {
+   "path": "core5/height-841.webp",
+   "source": "workspace/jojo-share-2026-12-29/height-841.webp",
+   "status": "final",
+   "bytes": 211698,
+   "sha256": "174573f03847c239fe9387578beb1b92bd73b1b67db1beb80098560c31f826e2"
+  },
+  {
+   "path": "height-system/height-866.webp",
+   "source": "workspace/jojo-share-2026-12-29/height-866.webp",
+   "status": "final-25char",
+   "bytes": 179680,
+   "sha256": "47955af91728141a8ca2734f5df6b927f411e5a921b952d55b1e7faf41e25abe"
+  },
+  {
+   "path": "height-system/height-859.webp",
+   "source": "workspace/jojo-share-2026-12-29/height-859.webp",
+   "status": "final-25char",
+   "bytes": 324880,
+   "sha256": "6fef18ed55cd6f872833f589701d333c75fd742d480b3ae4eddf538395d75c0b"
+  },
+  {
+   "path": "height-system/height-864.webp",
+   "source": "workspace/jojo-share-2026-12-29/height-864.webp",
+   "status": "final-25char",
+   "bytes": 471858,
+   "sha256": "0c1d935590c309dfd3bb133bd55c15aa8c99eda1b519b333e7485f5f371d9712"
+  },
+  {
+   "path": "height-system/height-862.webp",
+   "source": "workspace/jojo-share-2026-12-29/height-862.webp",
+   "status": "final-25char",
+   "bytes": 406178,
+   "sha256": "9635c2efcdcbe0aad746a609d9a5e871906cfa70b5e6fb44518a5da05104e642"
+  },
+  {
+   "path": "height-system/height-867.webp",
+   "source": "workspace/jojo-share-2026-12-29/height-867.webp",
+   "status": "final-25char",
+   "bytes": 1618888,
+   "sha256": "b3e840172fe8dea80e4c25d5c711550f8c077ac4abb7e2eb8917410868d9db23"
+  },
+  {
+   "path": "group2-unfinalized/A/Inzhu-A-closeup68.webp",
+   "source": "workspace/portrait-library/group2/A/Inzhu-A-closeup68.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 249192,
+   "sha256": "9a7142e836334e12bbe60abb08814aea510f3162fab38b3ed11af1d63b38faee"
+  },
+  {
+   "path": "group2-unfinalized/B/Inzhu-B-id.webp",
+   "source": "workspace/portrait-library/group2/B/Inzhu-B-id.webp",
+   "status": "selected-B-unfinalized-group",
+   "bytes": 830406,
+   "sha256": "a069b5c405ee5d6210e002ad773fb09d4465fa8ce9ba3e3d90f85dbfa99f9e65"
+  },
+  {
+   "path": "group2-unfinalized/C/Inzhu-C-white.webp",
+   "source": "workspace/portrait-library/group2/C/Inzhu-C-white.webp",
+   "status": "candidate-unfinalized-no-transparent",
+   "bytes": 378462,
+   "sha256": "3ab67bf046117bd535f12b37ad29653364c8d0271be9fc356c02b1a2c30d783f"
+  },
+  {
+   "path": "group2-unfinalized/D/Inzhu-D-fourview.webp",
+   "source": "workspace/portrait-library/group2/D/Inzhu-D-fourview.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 132918,
+   "sha256": "2d4aede475b226b19d59b8b51d9370c305e3910ab7939101b78d43af7b6d8839"
+  },
+  {
+   "path": "group2-unfinalized/A/Dana-A-closeup68.webp",
+   "source": "workspace/portrait-library/group2/A/Dana-A-closeup68.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 353394,
+   "sha256": "352d07f48286c5a9bc67affd2f0a5a8e38d6d786b3a5ba6017ff4b5a46f232b5"
+  },
+  {
+   "path": "group2-unfinalized/B/Dana-B-id.webp",
+   "source": "workspace/portrait-library/group2/B/Dana-B-id.webp",
+   "status": "selected-B-unfinalized-group",
+   "bytes": 773840,
+   "sha256": "c428de27564bb3eba17c92fe04e879734f48f32f613bd0e7ea9a53ecc591122f"
+  },
+  {
+   "path": "group2-unfinalized/C/Dana-C-white.webp",
+   "source": "workspace/portrait-library/group2/C/Dana-C-white.webp",
+   "status": "candidate-unfinalized-no-transparent",
+   "bytes": 255446,
+   "sha256": "4f405372a08ba1d8310a365217c898b7d5565bb998ed189b97e823352f4714b7"
+  },
+  {
+   "path": "group2-unfinalized/D/Dana-D-fourview.webp",
+   "source": "workspace/portrait-library/group2/D/Dana-D-fourview.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 187190,
+   "sha256": "eb0378a1fc8fb8cc84944c70e6c93d0d69123a50993b5c79067a71a4cec87129"
+  },
+  {
+   "path": "group2-unfinalized/A/Arman-A-closeup68.webp",
+   "source": "workspace/portrait-library/group2/A/Arman-A-closeup68.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 212756,
+   "sha256": "71fb97851d2851eedb1f30ec0ce1df3f791c2fbf1a1cde09a0741c69a0c1674f"
+  },
+  {
+   "path": "group2-unfinalized/B/Arman-B-id.webp",
+   "source": "workspace/portrait-library/group2/B/Arman-B-id.webp",
+   "status": "selected-B-unfinalized-group",
+   "bytes": 733680,
+   "sha256": "489bd9aecb190df57fbc28e6a8b17dd889bdb3870acca1244dae1f3726afa1ab"
+  },
+  {
+   "path": "group2-unfinalized/C/Arman-C-white.webp",
+   "source": "workspace/portrait-library/group2/C/Arman-C-white.webp",
+   "status": "candidate-unfinalized-no-transparent",
+   "bytes": 315204,
+   "sha256": "ff6243bcf728b15b7eb0c1a9f997033437e5d2e4623817b24dd242e6f4f59a8f"
+  },
+  {
+   "path": "group2-unfinalized/D/Arman-D-fourview.webp",
+   "source": "workspace/portrait-library/group2/D/Arman-D-fourview.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 137788,
+   "sha256": "451cf454206088c73be7eab6f0f9a73129fa0aad8b4655dc24b4ea13cf41b015"
+  },
+  {
+   "path": "group2-unfinalized/A/Leon-A-closeup68.webp",
+   "source": "workspace/portrait-library/group2/A/Leon-A-closeup68.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 179694,
+   "sha256": "07d5c31db91992e7bd16ac7e128c741be6ca0a2e7158bc0c4cd4012b57918a6c"
+  },
+  {
+   "path": "group2-unfinalized/B/Leon-B-id.webp",
+   "source": "workspace/portrait-library/group2/B/Leon-B-id.webp",
+   "status": "selected-B-unfinalized-group",
+   "bytes": 651908,
+   "sha256": "a9b0106e4ac417462002637feae516c447ef7fc7bf0bc1b6320e3fa79ae7a4c1"
+  },
+  {
+   "path": "group2-unfinalized/C/Leon-C-white.webp",
+   "source": "workspace/portrait-library/group2/C/Leon-C-white.webp",
+   "status": "candidate-unfinalized-no-transparent",
+   "bytes": 244794,
+   "sha256": "b3d059fd93d229283f7dc50cf4e3a7767394d6f660d90e6378ae6c965fb37e3c"
+  },
+  {
+   "path": "group2-unfinalized/D/Leon-D-fourview.webp",
+   "source": "workspace/portrait-library/group2/D/Leon-D-fourview.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 131458,
+   "sha256": "943405fd5a61e1cc2f7db585b7e6ef65b39d0aac304fd886866660965e09b1c1"
+  },
+  {
+   "path": "group2-unfinalized/A/Kai-A-closeup68.webp",
+   "source": "workspace/portrait-library/group2/A/Kai-A-closeup68.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 164614,
+   "sha256": "06385969c56230ada64e60e0d4daa237a78f37c0feb20b6dab80ee18883c2b11"
+  },
+  {
+   "path": "group2-unfinalized/B/Kai-B-id.webp",
+   "source": "workspace/portrait-library/group2/B/Kai-B-id.webp",
+   "status": "selected-B-unfinalized-group",
+   "bytes": 765848,
+   "sha256": "9ea1ff0a23e1442fb496ce03ad5c6915ed3dd7dd6e3de8011c7593bf5b24c8ad"
+  },
+  {
+   "path": "group2-unfinalized/C/Kai-C-white.webp",
+   "source": "workspace/portrait-library/group2/C/Kai-C-white.webp",
+   "status": "candidate-unfinalized-no-transparent",
+   "bytes": 309284,
+   "sha256": "2002a2d5c162bd82e3f7ee991d9befaa99c5f8664d745d297584997827d8659e"
+  },
+  {
+   "path": "group2-unfinalized/D/Kai-D-fourview.webp",
+   "source": "workspace/portrait-library/group2/D/Kai-D-fourview.webp",
+   "status": "candidate-unfinalized",
+   "bytes": 141570,
+   "sha256": "f80006e3d31ffb3069ef8c032110c5e585d898f7b5bd089ccb6f23390ee4dfa6"
+  },
+  {
+   "path": "group2-unfinalized/group2-height-passed.jpg",
+   "source": "workspace/portrait-library/group2/height-feet-match/group2-height-redtext-match-20261230-1911.jpg",
+   "status": "height-chart-passed",
+   "bytes": 1295952,
+   "sha256": "75b56998042268773dbc306fb9623e3d54d70eb32baceb9306cc0fc235c36f4a"
+  },
+  {
+   "path": "ef-trial/masha-fullbody-trial.webp",
+   "source": "workspace/portrait-library/ef-test/media-generation-edit-reference-the-first-image-0-3d2b27af-1395-433b-bba8-4b952bf61180.webp",
+   "status": "trial-not-final-G-candidate",
+   "bytes": 116672,
+   "sha256": "4dde4258cdd09ca6886bb85ee73c6734dea692cd1bedacfcc3840ad48f348394"
+  },
+  {
+   "path": "ef-trial/masha-expression-trial.webp",
+   "source": "workspace/portrait-library/ef-test/media-generation-edit-reference-the-first-image-0-1c166912-b4c6-413b-b2cc-c85e22793096.webp",
+   "status": "trial-not-final-F",
+   "bytes": 312290,
+   "sha256": "279b6a18beb5c2bdc7eb6335a53bdfe1b7a2096a0ad291cfb912404c1cf5d476"
+  },
+  {
+   "path": "docs/final-handoff-report.md",
+   "source": "workspace/eidoma-handoff-2026-12-30/final-report.md",
+   "status": "doc",
+   "bytes": 8805,
+   "sha256": "3d08df642252d55b383741ade13711b8ff68ca6ead52641abf2aa2c1a5a18caf"
+  },
+  {
+   "path": "docs/audit-A-characters-abcd.md",
+   "source": "workspace/eidoma-handoff-2026-12-30/audit-A-characters-abcd.md",
+   "status": "doc",
+   "bytes": 14698,
+   "sha256": "5dc15291e3d8af0adedd7e342f2c083e44ce5f06b44e6eda603ce941c86c812b"
+  },
+  {
+   "path": "docs/EF-spec-proposal.md",
+   "source": "workspace/eidoma-handoff-2026-12-30/EF-spec-proposal.md",
+   "status": "doc",
+   "bytes": 9185,
+   "sha256": "a669d24c489d3364c63fc554db44ce9e3ae70fd8797cea8f95d5aaeaaf7fef05"
+  },
+  {
+   "path": "docs/PRINCIPLES-36.md",
+   "source": "workspace/wardrobe-principles.md",
+   "status": "doc",
+   "bytes": 19661,
+   "sha256": "5439cf6d17cee3f030d15f8e94719e20824615bf8adc19d1cff757063061fab5"
+  },
+  {
+   "path": "docs/group2-character-sheets-PROPOSAL-unconfirmed.md",
+   "source": "workspace/portrait-library/group2/CHARACTER-SHEETS-PROPOSAL-2026-12-30.md",
+   "status": "doc",
+   "bytes": 1829,
+   "sha256": "00d79f3bc89f0ca700cb6e87f658535e6a5bc79838bb68cb8124a24a0207eae8"
+  }
+ ],
+ "missing": [],
+ "gaps": [
+  "Group2 C transparent 5/5 missing",
+  "core5 C transparent non-Dasha white-derived",
+  "E head turnaround: no material",
+  "F: trial only",
+  "Group2 unfinalized: A white recolor, Dana sync, women camisole, proposed fields"
+ ]
+}
